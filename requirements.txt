@@ -1,0 +1,5 @@
+telethon
+motor
+dnspython
+pymongo
+cryptg
